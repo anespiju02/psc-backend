@@ -1,0 +1,35 @@
+# --- Entornos Virtuales Locales ---
+.venv/
+venv/
+ENV/
+env/
+Active.activate
+*.pyc
+*.pyo
+*.pyd
+
+# --- Caché de Python y Compilación ---
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Configuraciones de IDEs (IntelliJ IDEA / VS Code) ---
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Variables de Entorno y Credenciales ---
+.env
+.flaskenv
+secrets.json

@@ -1,0 +1,21 @@
+# ==============================================================================
+# REQUIREMENTS.TXT - Pequeño Sistema Cognitivo (PSC)
+# ==============================================================================
+
+# Core Web Framework y Servidor Asíncrono
+fastapi>=0.110.0
+uvicorn>=0.28.0
+
+# Procesamiento de Datos y Estructuras Declarativas
+pandas>=2.2.0
+openpyxl>=3.1.2
+
+# Motor de Inteligencia Artificial Analógica (Algoritmo KNN / Ciclo CBR)
+scikit-learn>=1.4.0
+numpy>=1.26.0
+
+# Motor Ontológico y Estructural de Grafos Relacionales
+networkx>=3.2.1
+
+# Validación Epistemológica y Estricta de Tipos de Datos (OpenAPI Spec)
+pydantic>=2.6.0

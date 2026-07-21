@@ -5,6 +5,11 @@ from typing import List
 class ProyectoRequest(BaseModel):
     cui: int
 
+class DetallePuntaje(BaseModel):
+    criterio: str
+    puntos: int
+    cumple: bool
+
 class RespuestaPSC(BaseModel):
     cui: int
     nombre: str
@@ -17,6 +22,7 @@ class RespuestaPSC(BaseModel):
     recomendacion: str = "-"
     latitud: float
     longitud: float
+    desglose_score: List[DetallePuntaje] = []
 
 class ResumenDashboard(BaseModel):
     obras_riesgo_critico: int
